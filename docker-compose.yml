@@ -1,0 +1,12 @@
+version: "3.8"
+
+services:
+  gmail-imap-import:
+    build: .
+    container_name: gmail-imap-import
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - /volume1/homes/sylvain/Drive/gmail-imap-import:/data
+
